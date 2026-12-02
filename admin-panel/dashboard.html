@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FUTGLOBAL | Painel</title>
+<link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+<main class="dashboard">
+  <header class="topbar">
+    <div class="logo">FUT<span>GLOBAL</span></div>
+    <button type="button" id="sair-btn">SAIR</button>
+  </header>
+
+  <section class="editor">
+    <h2>Nova notícia</h2>
+
+    <form id="noticia-form">
+      <label for="titulo">Título da notícia</label>
+      <input id="titulo" maxlength="150" required placeholder="Digite o título">
+
+      <label for="categoria">Categoria</label>
+      <select id="categoria" required>
+        <option value="Brasil">Brasil</option>
+        <option value="Europa">Europa</option>
+        <option value="Libertadores">Libertadores</option>
+        <option value="Mercado da Bola">Mercado da Bola</option>
+      </select>
+
+      <label for="resumo">Resumo</label>
+      <textarea id="resumo" maxlength="300" placeholder="Resumo da notícia"></textarea>
+
+      <label for="conteudo">Texto completo</label>
+      <textarea id="conteudo" required placeholder="Escreva sua matéria aqui..."></textarea>
+
+      <label for="foto">Escolher foto da galeria (máximo 10 MB)</label>
+      <input id="foto" type="file" accept="image/jpeg,image/png,image/webp">
+
+      <img id="previa" alt="Prévia da imagem selecionada">
+
+      <label for="imagem">Ou cole o link HTTPS da imagem</label>
+      <input id="imagem" type="url" placeholder="https://...">
+
+      <button type="submit">PUBLICAR NOTÍCIA</button>
+      <p id="status"></p>
+    </form>
+  </section>
+
+  <section class="lista-noticias">
+    <h2>Publicações recentes</h2>
+    <div id="publicacoes"></div>
+  </section>
+</main>
+
+<script src="/js/dashboard.js"></script>
+</body>
+</html>

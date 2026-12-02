@@ -1,0 +1,23 @@
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Dependências
+node_modules/
+
+# Arquivos enviados
+uploads/
+
+# Arquivos privados
+admin-data/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema
+.DS_Store
+# Arquivos administrativos locais
+admin-server-backup.js
+setup-admin.js

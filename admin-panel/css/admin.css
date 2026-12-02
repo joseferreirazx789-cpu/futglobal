@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(140deg, #061426, #123d66);
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+.logo {
+  color: white;
+  font-size: 30px;
+  font-weight: 900;
+  margin-bottom: 30px;
+}
+
+.logo span {
+  color: #38a9ff;
+}
+
+.login-box {
+  background: white;
+  border-radius: 16px;
+  padding: 32px 25px;
+  text-align: left;
+  box-shadow: 0 15px 50px #0005;
+}
+
+.icone {
+  text-align: center;
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+h1 {
+  text-align: center;
+  color: #102641;
+  font-size: 23px;
+}
+
+.login-box > p {
+  text-align: center;
+  color: #7b8795;
+  margin: 10px 0 28px;
+  font-size: 13px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  color: #263b54;
+  font-size: 13px;
+  margin: 17px 0 8px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d7e0e9;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+input:focus {
+  border-color: #168be0;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: #087dcc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-top: 25px;
+}
+
+#mensagem {
+  text-align: center;
+  margin-top: 15px;
+  color: #c0392b;
+  font-size: 13px;
+}
+
+footer {
+  color: #b6cce0;
+  font-size: 12px;
+  margin-top: 25px;
+}
+
+.dashboard {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  margin-bottom: 25px;
+}
+
+.topbar button {
+  width: auto;
+  margin: 0;
+  padding: 10px 15px;
+}
+
+.editor {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+}
+
+.editor h2 {
+  color: #102641;
+  margin-bottom: 20px;
+}
+
+.editor label {
+  display: block;
+  margin: 12px 0 6px;
+  color: #102641;
+}
+
+.editor textarea,
+.editor select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d7e0e9;
+  border-radius: 8px;
+  font: inherit;
+  margin-bottom: 12px;
+}
+
+.editor textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.editor input {
+  margin-bottom: 12px;
+}
+
+#previa {
+  display: none;
+  max-width: 100%;
+  max-height: 240px;
+  object-fit: contain;
+  margin: 10px 0 18px;
+  border-radius: 10px;
+}
+
+#status {
+  color: #168be0;
+  margin-top: 12px;
+}
+
+.lista-noticias {
+  margin-top: 30px;
+  color: white;
+}
+
+.publicacao {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  margin-top: 12px;
+  color: #102641;
+}
+
+.publicacao p {
+  color: #68778a;
+  margin-top: 8px;
+}

@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f3f5f8;
+  color: #172235;
+  font-family: Arial, sans-serif;
+}
+
+.topo {
+  background: #071629;
+  color: white;
+  padding: 19px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.marca {
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.marca span span {
+  color: #38a9ff;
+}
+
+.icone {
+  color: #38a9ff;
+}
+
+#pesquisa {
+  background: #142c48;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  font-size: 25px;
+  padding: 5px 13px;
+}
+
+.menu {
+  background: #102641;
+  display: flex;
+  gap: 25px;
+  padding: 15px 6%;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  color: #38a9ff;
+}
+
+.destaque {
+  background: linear-gradient(120deg, #071629, #174d80);
+  color: white;
+  padding: 65px 7%;
+}
+
+.etiqueta {
+  color: #55baff;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.destaque h1 {
+  font-size: clamp(30px, 6vw, 48px);
+  max-width: 650px;
+  margin: 18px 0;
+}
+
+.destaque p {
+  color: #c5d7e9;
+  line-height: 1.6;
+  max-width: 500px;
+}
+
+.noticias {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.titulo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #168be0;
+  padding-bottom: 12px;
+  margin-bottom: 25px;
+}
+
+.titulo span {
+  color: #168be0;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.vazio {
+  background: white;
+  padding: 35px 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.vazio p {
+  color: #788598;
+  margin-top: 10px;
+}
+
+footer {
+  background: #071629;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+  line-height: 2;
+}
+
+footer p, footer small {
+  color: #aebfd1;
+}
+
+@media(max-width: 600px) {
+  .topo {
+    padding: 17px 5%;
+  }
+
+  .marca {
+    font-size: 22px;
+  }
+
+  .menu {
+    gap: 20px;
+    padding: 14px 5%;
+  }
+
+  .destaque {
+    padding: 50px 6%;
+  }
+}
